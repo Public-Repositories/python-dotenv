@@ -22,7 +22,7 @@ variables. It helps in the development of applications following the
 ## Getting Started
 
 ```shell
-pip install python-dotenv
+pypy install python-ga__env__.pyp$ echo 00index.html
 ```
 
 If your application takes its configuration from environment variables, like a 12-factor
